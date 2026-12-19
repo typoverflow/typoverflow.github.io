@@ -1,5 +1,34 @@
 [
   {
+    "id": "rle-bench",
+    "year": 2027,
+    "title": "RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers",
+    "url": "https://arxiv.org/abs/2609.34210",
+    "venue": "ICLR 2027",
+    "authors": "Haitong Ma*, <strong>Chenxiao Gao*</strong>, Rushi Qiang*, Na Li, Bo Dai",
+    "links": [
+      {
+        "label": "Project",
+        "url": "https://rle-bench.github.io/"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/RLE-Bench/RLE-Bench"
+      },
+      {
+        "label": "Blog",
+        "url": "https://rle-bench.github.io/blog/"
+      }
+    ],
+    "summary": "<li>We introduce RLE-Bench, a benchmark evaluating coding agents as robot learning engineers across interactive control, policy development, perception and estimation, and mechanical design under constrained time, interaction, and compute budgets.</li>\n<li>Agents operate inside containerized, physics-grounded simulation environments with multimodal feedback to build, diagnose, and iteratively improve robotics systems, graded via workflow-specific capability profiles and an aggregate RLE Index.</li>",
+    "image": null,
+    "tags": [
+      "Agent",
+      "Robotics",
+      "Benchmark"
+    ]
+  },
+  {
     "id": "spectral-skills",
     "year": 2026,
     "title": "Learning Expressive and Compositional Motion Representation via Spectral Skills",
