@@ -29,6 +29,34 @@
     ]
   },
   {
+    "id": "spectral-rl",
+    "year": 2026,
+    "title": "Spectral Representation-based Reinforcement Learning",
+    "url": "https://jmlr.org/papers/v27/25-3174.html",
+    "venue": "JMLR 2026",
+    "authors": "<strong>Chenxiao Gao</strong>, Haotian Sun, Na Li, Dale Schuurmans, Bo Dai",
+    "links": [
+      {
+        "label": "Preprint",
+        "url": "https://arxiv.org/abs/2512.15036"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/spectral-rl/spectral-rl"
+      },
+      {
+        "label": "Project",
+        "url": "https://spectral-rl.github.io/"
+      }
+    ],
+    "summary": "<li>We derive spectral representations from a decomposition of the transition operator, yielding an effective abstraction of the system dynamics with a clear theoretical characterization for downstream policy optimization.</li>\n        <li>The framework covers latent-variable and energy-based dynamics, extends to POMDPs, and matches or exceeds strong baselines on 20+ DeepMind Control Suite tasks.</li>",
+    "image": "/images/SpectralRL/banner.png",
+    "tags": [
+      "Reinforcement Learning",
+      "Representation Learning"
+    ]
+  },
+  {
     "id": "spectral-skills",
     "year": 2026,
     "title": "Learning Expressive and Compositional Motion Representation via Spectral Skills",
@@ -126,30 +154,6 @@
     "tags": [
       "Reinforcement Learning",
       "Diffusion & Flow"
-    ]
-  },
-  {
-    "id": "spectral-rl",
-    "year": 2025,
-    "title": "Spectral Representation-based Reinforcement Learning",
-    "url": "https://arxiv.org/abs/2512.15036",
-    "venue": "JMLR (accepted)",
-    "authors": "<strong>Chenxiao Gao</strong>, Haotian Sun, Na Li, Dale Schuurmans, Bo Dai",
-    "links": [
-      {
-        "label": "Code",
-        "url": "https://github.com/spectral-rl/spectral-rl"
-      },
-      {
-        "label": "Project",
-        "url": "https://spectral-rl.github.io/"
-      }
-    ],
-    "summary": "<li>We derive spectral representations from a decomposition of the transition operator, yielding an effective abstraction of the system dynamics with a clear theoretical characterization for downstream policy optimization.</li>\n        <li>The framework covers latent-variable and energy-based dynamics, extends to POMDPs, and matches or exceeds strong baselines on 20+ DeepMind Control Suite tasks.</li>",
-    "image": "/images/SpectralRL/banner.png",
-    "tags": [
-      "Reinforcement Learning",
-      "Representation Learning"
     ]
   },
   {

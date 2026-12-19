@@ -43,6 +43,10 @@ Feel free to contact me if you are interested in my research!
     <div class="news-year">2026</div>
     <ul class="news-items">
       <li class="news-item">
+        <div><img class="news-emoji" src="{{ '/images/emoji/party-popper.svg' | relative_url }}" alt="🎉"> <a href="https://jmlr.org/papers/v27/25-3174.html">Spectral Representation-based Reinforcement Learning</a> is now published in <strong>JMLR</strong> (Vol. 27, 2026)! Explore the <a href="https://spectral-rl.github.io/">project page</a>.</div>
+        <time datetime="2026-12">Dec</time>
+      </li>
+      <li class="news-item">
         <div><img class="news-emoji" src="{{ '/images/emoji/party-popper.svg' | relative_url }}" alt="🎉"> <a href="https://arxiv.org/abs/2609.34210">RLE-Bench: A Qualifying Exam for Coding Agents as Robot Learning Engineers</a> has been accepted to <strong>ICLR 2027</strong>! Explore the <a href="https://rle-bench.github.io/">project page</a>.</div>
         <time datetime="2026-12">Dec</time>
       </li>
